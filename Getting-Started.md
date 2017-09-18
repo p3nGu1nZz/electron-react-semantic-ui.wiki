@@ -9,3 +9,27 @@ There is a fantastic tool the bright minds at the [Facebook Incubator](https://g
 - Text Editor such as [Sublime](https://www.sublimetext.com/) or [Notepad++](https://notepad-plus-plus.org/)
 - [NodeJS](https://nodejs.org/en/) - [download](https://nodejs.org/en/download/current/)
 - [Yarn](https://yarnpkg.com/en/) - [download](https://yarnpkg.com/en/docs/install)
+
+### Goals
+- avoid ejecting the React app
+- minimize glue to get React and Electron working together
+- preserve the defaults, assumptions and conventions made by Electron and create-react-app/React. (This can make it easier to use other tools that assume/require such conventions.)
+- integrate better process and package management
+- allow for automated build distribution on target platforms
+- implement a snazzy and elegant ui component library
+
+### Basic Recipe
+- run create-react-app to generate a basic React application
+- run npm install --save-dev electron
+- add main.js from electron-quick-start (we’ll rename it to electron-starter.js, for clarity)
+- modify call to mainWindow.loadURL (in electron-starter.js) to use localhost:3000 (webpack-dev-server)
+- add a main entry to package.json for electron-starter.js
+- add a run target to start Electron to package.json
+- npm start followed by npm run electron
+- install foreman Profile for runtime
+- install yarn for better package management
+- add semantic ui into the project for ui components
+- write some test units to make sure everything works okay
+- add build distribution scripts to create runtime binaries
+- review distribution and CI automation
+- Done! Ready to add your own code
