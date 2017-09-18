@@ -3,7 +3,7 @@ This guide will help you get up and running with the correct tech stack and tool
 
 This build stack doesn't require yucky webpack. However you can integrate it if you wish to make more work for yourself. [GulpJS](https://gulpjs.com/) is a more streamlined build framework and is utilized by [Semantic-UI](https://react.semantic-ui.com/introduction). There are many reasons why we prefer this that will be discussed later on in this guide.
 
-There is a fantastic tool the bright minds at the [Facebook Incubator](https://github.com/facebookincubator) created for [generating react web applications](https://github.com/facebookincubator/create-react-app). This wizard will create and setup the project skeleton that will be integrated into our electron framework. It is a pretty extensible tool, and we will only be scratching the surface. Many of its features becomes automated with this project stack which is why we will not go into full detail about all that it can do.
+There is a fantastic tool the bright minds at the [Facebook Incubator](https://github.com/facebookincubator) created for [generating react web applications](https://github.com/facebookincubator/create-react-app). This wizard will create and setup the project skeleton that will be integrated into our electron framework. It is a pretty extensible tool, and we will only be scratching the surface. Many of its features becomes automated with this project stack which is why we will not go into full detail about all that it can do. Mainly it lets the developer use simple commands, such as npm start and npm run build to run and build their apps.
 
 ### Pre-Requistes
 - Text Editor such as [Sublime](https://www.sublimetext.com/) or [Notepad++](https://notepad-plus-plus.org/)
