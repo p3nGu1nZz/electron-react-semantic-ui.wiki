@@ -19,8 +19,8 @@ There is a fantastic tool the bright minds at the [Facebook Incubator](https://g
 - implement a snazzy and elegant ui component library
 
 ### Basic Recipe
-- run create-react-app to generate a basic React application
-- run npm install --save-dev electron
+1) run create-react-app to generate a basic React application
+2) run npm install --save-dev electron
 - add main.js from electron-quick-start (we’ll rename it to electron-starter.js, for clarity)
 - modify call to mainWindow.loadURL (in electron-starter.js) to use localhost:3000 (webpack-dev-server)
 - add a main entry to package.json for electron-starter.js
