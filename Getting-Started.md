@@ -1,3 +1,3 @@
-# Getting Started
+## Welcome
 
-Welcome to developing electron applications using NodeJS, React, and Semantic UI.
+This page will help you learn how to develop electron applications using NodeJS, React, and Semantic UI.
