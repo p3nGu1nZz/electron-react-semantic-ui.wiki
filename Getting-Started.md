@@ -21,15 +21,15 @@ There is a fantastic tool the bright minds at the [Facebook Incubator](https://g
 ### Basic Recipe
 1) run create-react-app to generate a basic React application
 2) run npm install --save-dev electron
-- add main.js from electron-quick-start (we’ll rename it to electron-starter.js, for clarity)
-- modify call to mainWindow.loadURL (in electron-starter.js) to use localhost:3000 (webpack-dev-server)
-- add a main entry to package.json for electron-starter.js
-- add a run target to start Electron to package.json
-- npm start followed by npm run electron
-- install foreman Profile for runtime
-- install yarn for better package management
-- add semantic ui into the project for ui components
-- write some test units to make sure everything works okay
-- add build distribution scripts to create runtime binaries
-- review distribution and CI automation
-- Done! Ready to add your own code
+3) add main.js from electron-quick-start (we’ll rename it to electron-starter.js, for clarity)
+4) modify call to mainWindow.loadURL (in electron-starter.js) to use localhost:3000 (webpack-dev-server)
+5) add a main entry to package.json for electron-starter.js
+6) add a run target to start Electron to package.json
+7) npm start followed by npm run electron
+8) install foreman Profile for runtime
+9) install yarn for better package management
+10) add semantic ui into the project for ui components
+11) write some test units to make sure everything works okay
+12) add build distribution scripts to create runtime binaries
+13) review distribution and CI automation
+14) Done! Ready to add your own code
